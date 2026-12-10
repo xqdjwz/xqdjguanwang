@@ -1,4 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://xqdj.win/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://xqdj.win/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://xqdj.win/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xqdj.win/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xqdj.win/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xqdj.win/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xqdj.win/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xqdj.win/"/>
+  </url>
+  <url>
+    <loc>https://xqdj.win/zh-tw/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://xqdj.win/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xqdj.win/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xqdj.win/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xqdj.win/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xqdj.win/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xqdj.win/"/>
+  </url>
+  <url>
+    <loc>https://xqdj.win/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://xqdj.win/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xqdj.win/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xqdj.win/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xqdj.win/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xqdj.win/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xqdj.win/"/>
+  </url>
+  <url>
+    <loc>https://xqdj.win/de/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://xqdj.win/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xqdj.win/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xqdj.win/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xqdj.win/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xqdj.win/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xqdj.win/"/>
+  </url>
+  <url>
+    <loc>https://xqdj.win/ja/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://xqdj.win/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://xqdj.win/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://xqdj.win/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://xqdj.win/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://xqdj.win/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://xqdj.win/"/>
+  </url>
 </urlset>
